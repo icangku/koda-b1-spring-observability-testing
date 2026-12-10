@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-TiketApplication<com.kodaticket-tiket>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.koda.tiket.TiketApplication",
+      "projectName": "com.kodaticket-tiket",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}

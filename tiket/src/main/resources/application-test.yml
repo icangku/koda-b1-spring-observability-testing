@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: tiket
+  web:
+    error:
+      include-stacktrace: never
+      include-message: never
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
+logging:
+  level:
+    root: WARN
+server:
+  port: 0
+  shutdown: graceful
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics,logger,info,prometheus
+    jackson:
+      isolated-json-mapper: false
+store:
+  ticket:
+    min-price: 1000
+    max-page-size: 100
+
+springdoc:
+  api-docs:
+    enabled: true
+
+scalar:
+  enabled: true
+  path: /scalar
+  url: /v3/api-docs
